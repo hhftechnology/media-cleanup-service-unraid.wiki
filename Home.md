@@ -98,7 +98,7 @@ The service can work with either Plex, Sonarr, or both, giving you flexibility i
   <Overview>Automated media cleanup service for Plex and Sonarr</Overview>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://raw.githubusercontent.com/your-repo/media-cleanup/master/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/hhftechnology/media-cleanup-service-unraid/master/icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
@@ -273,9 +273,8 @@ The service has significant power to delete files. Follow these essential safety
 ## Getting Help
 
 If you encounter any issues or need assistance:
-1. Check the [GitHub repository](https://github.com/hhftechnology/media-cleanup-service)
-2. Visit the [Unraid Community Forums](https://forums.unraid.net)
-3. Review the container logs for detailed error messages
+1. Check the [GitHub repository](https://github.com/hhftechnology/media-cleanup-service-unraid)
+2. Review the container logs for detailed error messages
 
 Remember to always backup your data before making significant changes to your media management setup.
 
